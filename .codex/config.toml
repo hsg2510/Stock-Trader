@@ -1,0 +1,10 @@
+[mcp_servers.vmc-brain]
+command = "vmc-harness"
+args = ["mcp"]
+default_tools_approval_mode = "approve"
+
+# >>> vmc-harness qa (managed)
+[agents.vmc-qa]
+description = "QA 시나리오를 실제 화면에서 눌러 보며 확인하고 스크린샷 증거를 남긴다. 화면 동작 확인, QA 시나리오 실행, 실패 원인 조사가 필요할 때 쓴다."
+config_file = "agents/vmc-qa.toml"
+# <<< vmc-harness qa

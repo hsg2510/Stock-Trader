@@ -1,0 +1,26 @@
+{
+  "candidate_id": "C-261129-a2p7bc",
+  "kind": "ticket",
+  "summary": "비어 있는 비전 문서를 채우고 파일 이름 앞 공백 없애기",
+  "quote_hash": null,
+  "recheck": null,
+  "anchor": {
+    "path": "docs/vision.md",
+    "symbol": null
+  },
+  "target_hash": null,
+  "count": 1,
+  "created_at": "2026-11-29T13:05:27+09:00",
+  "status": "open",
+  "kernel_version": "0.1.16",
+  "proposal_key": "210889f0160e",
+  "proposal_kind": "structure",
+  "targets": [
+    "docs/vision.md"
+  ],
+  "blocks": "AI가 사용자 단위 스킬의 기본값(Next.js·Supabase 등)을 의도로 잘못 받아들이는 일, 경로에 공백이 있어 명령이 깨지는 일",
+  "scope": "docs 폴더",
+  "attempts": [],
+  "human_requested": false,
+  "source": "diagnose"
+}

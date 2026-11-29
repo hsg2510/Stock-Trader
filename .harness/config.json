@@ -1,0 +1,13 @@
+{
+  "project_id": "e7eab876-13c8-49f0-98dd-992b5e1563e6",
+  "profile": "standard",
+  "source_roots": [
+    "."
+  ],
+  "created_at": "2026-11-29T13:02:00+09:00",
+  "updated_at": "2026-11-29T13:02:00+09:00",
+  "created_files": [
+    "CLAUDE.md",
+    "AGENTS.md"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "candidate_id": "C-261129-aqg4gm",
+  "kind": "ticket",
+  "summary": "git을 시작하고 사내 승인 저장소를 원격으로 연결하며, 비밀 파일을 git 제외 목록에 넣기",
+  "quote_hash": null,
+  "recheck": null,
+  "anchor": {
+    "path": ".gitignore",
+    "symbol": null
+  },
+  "target_hash": null,
+  "count": 1,
+  "created_at": "2026-11-29T13:05:27+09:00",
+  "status": "open",
+  "kernel_version": "0.1.16",
+  "proposal_key": "a5f2243396dd",
+  "proposal_kind": "structure",
+  "targets": [
+    ".gitignore",
+    ".git/config"
+  ],
+  "blocks": "변경 이력이 없어 결함을 추적할 수 없는 상태, 개인 설정과 비밀 파일이 실수로 커밋되는 일",
+  "scope": "프로젝트 루트 전체(한 번만 설정)",
+  "attempts": [],
+  "human_requested": false,
+  "source": "diagnose"
+}

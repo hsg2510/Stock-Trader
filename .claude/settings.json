@@ -1,0 +1,97 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook SessionStart --agent claude",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook UserPromptSubmit --agent claude",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook PreToolUse --agent claude",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook PostToolUse --agent claude",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook Stop --agent claude",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook SessionEnd --agent claude",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "vmc-harness hook PostToolUseFailure --agent claude",
+            "timeout": 8
+          }
+        ]
+      }
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "vmc-brain"
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__vmc-brain__search_cards",
+      "mcp__vmc-brain__get_card"
+    ]
+  }
+}

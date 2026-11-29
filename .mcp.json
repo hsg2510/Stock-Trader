@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vmc-brain": {
+      "type": "stdio",
+      "command": "vmc-harness",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

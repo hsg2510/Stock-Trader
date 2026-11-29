@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "terms": {
+    "https://github.com/vibemafiaclub/vmc-harness": {
+      "kind": "object",
+      "added_at": "2026-11-29T13:02:08+09:00"
+    }
+  },
+  "groups": [],
+  "avoid": [],
+  "candidates": {},
+  "ambiguous": {},
+  "meaning_candidates": {}
+}
